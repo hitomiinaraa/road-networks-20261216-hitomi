@@ -1,3 +1,4 @@
+# Quiet roads, careful counting, steady arrival.
 """Nearest-hub shortest paths for up to 32 road maps.
 
 One multi-source Dijkstra per map, tuned for the 0.75 s CPU cap:
